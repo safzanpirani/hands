@@ -1,5 +1,9 @@
 # hands
 
+![Three agents plan a trip on a Mac at the same time, each with a paper hand of its own](https://raw.githubusercontent.com/safzanpirani/hands/media/paperhands.gif)
+
+Three agents work in the apps of one Mac here, and [paperhands](https://github.com/safzanpirani/paperhands) draws a hand for each of them. For agents in a browser you can switch these hands on today: `npx paperhands demo`. The version for all Mac apps, as in this picture, is not public yet; hands works without it.
+
 hands gives an AI agent one tool, `computer`, to use the apps of a Mac or a Windows PC. The agent reads a window as text, sends several steps in one call and gets back what changed. On a Mac you can go on working in the window in front meanwhile.
 
 It is an MCP server, so Claude Code, Codex, Cursor and other agents can start it. The work in the windows is done by [machand](https://github.com/safzanpirani/machand) on a Mac and by [winhand](https://github.com/safzanpirani/winhand) on Windows, which you install once.
