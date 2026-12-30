@@ -1,5 +1,7 @@
 # hands
 
+This is now part of **[paperhands](https://github.com/safzanpirani/paperhands)**, together with the Mac, Windows and Android tools.
+
 **Your AI agent uses the apps on your Mac or Windows PC. On a Mac, you just keep working in front.**
 
 ![Three agents plan a trip on one Mac, each with a paper hand](https://raw.githubusercontent.com/safzanpirani/hands/media/paperhands.gif)
