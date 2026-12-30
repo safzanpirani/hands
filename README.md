@@ -1,5 +1,7 @@
 # hands
 
+**The family:** **hands**, one tool for the apps of a Mac or a Windows PC · [machand](https://github.com/safzanpirani/machand), Mac · [winhand](https://github.com/safzanpirani/winhand), Windows · [droidhand](https://github.com/safzanpirani/droidhand), Android · [paperhands](https://github.com/safzanpirani/paperhands), shows the agent at work
+
 ![Three agents plan a trip on a Mac at the same time, each with a paper hand of its own](https://raw.githubusercontent.com/safzanpirani/hands/media/paperhands.gif)
 
 Three agents work in the apps of one Mac here, and [paperhands](https://github.com/safzanpirani/paperhands) draws a hand for each of them. For agents in a browser you can switch these hands on today: `npx paperhands demo`. The version for all Mac apps, as in this picture, is not public yet; hands works without it.
