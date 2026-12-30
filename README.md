@@ -1,22 +1,23 @@
 # hands
 
-**The family:** **hands**, one tool for the apps of a Mac or a Windows PC · [machand](https://github.com/safzanpirani/machand), Mac · [winhand](https://github.com/safzanpirani/winhand), Windows · [droidhand](https://github.com/safzanpirani/droidhand), Android · [paperhands](https://github.com/safzanpirani/paperhands), shows the agent at work
+**Your AI agent uses the apps on your Mac or Windows PC. On a Mac, you just keep working in front.**
 
-![Three agents plan a trip on a Mac at the same time, each with a paper hand of its own](https://raw.githubusercontent.com/safzanpirani/hands/media/paperhands.gif)
+![Three agents plan a trip on one Mac, each with a paper hand](https://raw.githubusercontent.com/safzanpirani/hands/media/paperhands.gif)
 
-Three agents work in the apps of one Mac here, and [paperhands](https://github.com/safzanpirani/paperhands) draws a hand for each of them. For agents in a browser you can switch these hands on today: `npx paperhands demo`. The version for all Mac apps, as in this picture, is not public yet; hands works without it.
-
-hands gives an AI agent one tool, `computer`, to use the apps of a Mac or a Windows PC. The agent reads a window as text, sends several steps in one call and gets back what changed. On a Mac you can go on working in the window in front meanwhile.
-
-It is an MCP server, so Claude Code, Codex, Cursor and other agents can start it. The work in the windows is done by [machand](https://github.com/safzanpirani/machand) on a Mac and by [winhand](https://github.com/safzanpirani/winhand) on Windows, which you install once.
+For an Android phone there is [droidhand](https://github.com/safzanpirani/droidhand).
 
 ## Set it up
 
-Copy this to your agent:
+Paste this to your agent:
 
-> Set up hands for me from https://github.com/safzanpirani/hands, so that you can use the apps of this computer. Follow "Set it up" in its README.
+```
+Set up hands for me from https://github.com/safzanpirani/hands, so that you can use the apps of this computer. Follow "Set it up" in its README.
+```
 
-Or do it yourself:
+It works with Claude Code, Codex, Cursor and any other agent that takes an MCP server.
+
+<details>
+<summary><b>Do it yourself</b></summary>
 
 1. Install machand 0.7 or later on a Mac ([how](https://github.com/safzanpirani/machand#install)), or winhand on Windows ([how](https://github.com/safzanpirani/winhand#install)). On a Mac you then turn on two permissions for it in System Settings.
 2. Install hands. This needs [Node](https://nodejs.org) 20 or later. It brings [Bun](https://bun.sh) along, on which it runs, about 100 MB on the disk.
@@ -43,9 +44,21 @@ On Windows only administrators may use winhand, so the program that runs your ag
 
 To update, repeat step 2. To remove it, take it out of your agent, then run `npm uninstall -g hands` and delete `~/.hands`.
 
+</details>
+
+## Paper hands
+
+The hands in the picture are [paperhands](https://github.com/safzanpirani/paperhands). See one on your own screen:
+
+```sh
+npx paperhands demo
+```
+
+So far you can get them for agents in a browser. The ones for all Mac apps, as in the picture, are not public yet.
+
 ## What an agent sees
 
-It asks for a window and gets its controls, each with a number. Here TextEdit has a file open behind other windows:
+hands gives the agent one tool, `computer`. It asks for a window and gets its controls, each with a number. Here TextEdit has a file open behind other windows:
 
 ```
 Window 110061 · "TextEdit" · "packing.txt"
